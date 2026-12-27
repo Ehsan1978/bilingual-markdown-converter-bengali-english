@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.bmc-data/
+.checkpoints/
+ocr/node_modules/
+ocr/tessdata/

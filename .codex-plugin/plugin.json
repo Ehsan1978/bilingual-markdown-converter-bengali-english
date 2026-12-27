@@ -1,0 +1,34 @@
+{
+  "interface": {
+    "capabilities": [
+      "Interactive"
+    ],
+    "category": "Productivity",
+    "composerIcon": "./assets/bilingual-monogram.png",
+    "defaultPrompt": [
+      "Convert my uploaded PDF into Markdown, preserving English and Bengali text and page references.",
+      "Transcribe this scanned judgment to Markdown and flag uncertain OCR.",
+      "Convert these documents into separate Markdown files and a conversion report."
+    ],
+    "developerName": "Ehsan Siddiq",
+    "displayName": "Bilingual Markdown Converter",
+    "logo": "./assets/bilingual-monogram.png",
+    "longDescription": "Create reviewable UTF-8 Markdown from English, Bengali and mixed-language PDFs, DOCX files and images using local OCR and resumable conversion.",
+    "shortDescription": "English & Bangla to Markdown"
+  },
+  "name": "bilingual-markdown-converter",
+  "version": "0.2.0",
+  "description": "Convert English, Bengali and bilingual source documents to faithful Markdown, with page references, OCR review and optional local conversion.",
+  "author": {
+    "name": "Ehsan Siddiq"
+  },
+  "keywords": [
+    "markdown",
+    "Bengali",
+    "Bangla",
+    "OCR",
+    "legal documents",
+    "PDF"
+  ],
+  "skills": "./skills"
+}

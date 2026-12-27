@@ -4,6 +4,17 @@ Version 0.2.0
 
 Convert English, বাংলা and mixed-language PDFs, Word .docx files and document images to UTF-8 Markdown using local OCR. The Codex skill wraps the CLI. The browser interface runs on your computer.
 
+## Quick start in Codex
+
+1. **Download and unzip the plugin.** [Download Bilingual Markdown Converter v0.2.0](https://github.com/Ehsan1978/bilingual-markdown-converter-bengali-english/releases/download/v0.2.0/Bilingual-Markdown-Converter-0.2.0-MIT.zip).
+2. **Install the local dependencies.** Follow [Install](#install) to set up Python and Tesseract. For bilingual OCR, install the English (`eng`) and Bengali (`ben`) language data.
+3. **Add the plugin to Codex.** Follow [Use from Codex](#use-from-codex) to register the extracted folder as a local plugin. Select **Bilingual Markdown Converter** in Codex.
+4. **Give Codex a document.** Attach a PDF, DOCX file, or scan, or point Codex to a local file. Try this prompt:
+
+   > Convert this document to Markdown. Preserve the Bengali and English text and original page references. Flag uncertain readings and include a quality-control report.
+
+5. **Review the result.** Check flagged readings, especially names, numbers, and legal citations, against the original.
+
 ## Install
 
 Use Python 3.11–3.13. From this package directory:

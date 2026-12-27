@@ -60,3 +60,7 @@ Use physical PDF page numbers for folio keys. The Markdown keeps printed and pap
 - Check `coverage_complete`, `pages_unprocessed`, duplicate warnings and `manual_review_pages` in the report. Complete page coverage means each requested page has a corresponding section. Manual review also covers omissions that OCR cannot detect.
 - Install `requirements-dev.txt`, then run `python -m unittest discover -s tests -v` after updating dependencies or extraction logic. Verify representative digital, scanned and mixed pages with both language models. Keep prior results and checkpoints until the updated output has been reviewed.
 - For a release, increment both plugin manifest versions, update the skill and setup docs, run the tests, and package the source and assets. Exclude user documents, OCR models, virtual environments, caches and build outputs. Keep the plugin's existing name when reloading a new version.
+
+## License
+
+Bilingual Markdown Converter is licensed under the [MIT License](LICENSE).
